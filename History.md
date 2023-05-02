@@ -60,6 +60,7 @@
 - Added an `IconTexture` for the **AddOns** menu. (#37)
 - Updated the `API_VERSION` to `100100`.
 - Updated the `Interface` version for **Retail** to `100100`. (#36)
+- Updated the `X-Discord` ToC entry.
 
 ## [10.0.7][Top]
 
