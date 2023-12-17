@@ -9,6 +9,8 @@ Welcome to the wiki for **Masque: Serenity**. General information about the proj
   - [Contributors](Contributors "Project Contributors")
   - [History](History "Project History")
 
+<br />
+
 [//]: # (Links)
 
 [Top]: #Top (Top of the Page)
