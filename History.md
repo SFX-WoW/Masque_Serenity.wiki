@@ -2,6 +2,10 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [10.2.0](#1020)
+- [10.1.7](#1017)
+- [10.1.6](#1016)
+- [10.1.5](#1015)
 - [10.1.0](#1010)
 - [10.0.7](#1007)
 - [10.0.5](#1005)
@@ -55,6 +59,25 @@
 
 </p></details>
 
+## [10.2.0][Top
+
+- Updated the `Interface` version for **Retail** to `100200`. (#43)
+- Updated the `Interface` version for **Wrath Classic** to `30403`. (#42)
+
+## [10.1.7][Top]
+
+- Updated the `Interface` version for **Retail** to `100107`. (#41)
+- Updated the `Interface` version for **Classic** to `11404`. (#40)
+
+## [10.1.6][Top]
+
+- Updated the `SpellAlert` size for **Masque** 10.1.5.
+
+## [10.1.5][Top]
+
+- Updated the `Interface` version for **Retail** to `100105`. (#39)
+- Updated the `Interface` version for **Wrath Classic** to `30402`. (#38)
+
 ## [10.1.0][Top]
 
 - Added an `IconTexture` for the **AddOns** menu. (#37)
@@ -80,78 +103,76 @@
 
 - Minor code clean-up.
 - Updated the `API_VERSION` to `100002`. (#30)
-- Updated the `Interface` version for _Retail_ to `100002`. (#31)
+- Updated the `Interface` version for **Retail** to `100002`. (#31)
 
 ## [10.0.1][Top]
 
-- Fixed an issue that allowed the `HotKey`, `Duration` and `Name` text to extend beyond the button.
+- Fixed an issue that allowed the `HotKey`, `Duration` and `Name` text to extend beyond the button. (#29)
 
 ## [10.0.0][Top]
 
-- Removed the _TBC Classic_ ToC file.
-- Updated the `Interface` version for _Retail_ to `100000`.
-- Updated the skins for Masque 10.0.0.
-
-[Release History](https://github.com/SFX-WoW/Masque_Serenity/wiki/History)
+- Removed the **TBC Classic** ToC file.
+- Updated the `Interface` version for **Retail** to `100000`. (#27)
+- Updated the skins for **Masque** 10.0.0. (#28)
 
 ## [9.2.7][Top]
 
-- Updated the `Interface` version for _Retail_ to `90207`.
+- Updated the `Interface` version for **Retail** to `90207`. (#26)
 
 ## [9.2.6][Top]
 
-- Added _Wrath of the Lich King Classic_ support.
+- Added **Wrath Classic** support. (#25)
 
 ## [9.2.5][Top]
 
-- Updated the `Interface` version for _Retail_ to `90205`.
+- Updated the `Interface` version for **Retail** to `90205`. (#24)
 
 ## [9.2.1][Top]
 
-- Updated the `Interface` version for _Classic_ to `11403`.
-- Updated the `Interface` version for _TBC Classic_ to `20504`.
+- Updated the `Interface` version for **Classic Era** to `11403`. (#21)
+- Updated the `Interface` version for **TBC Classic** to `20504`. (#22)
 
 ## [9.2.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90200`.
-- Updated the `Interface` version for _Classic_ to `11402`.
-- Updated the `Interface` version for _TBC Classic_ to `20503`.
+- Updated the `Interface` version for **Retail** to `90200`. (#20)
+- Updated the `Interface` version for **Classic Era** to `11402`. (#19)
+- Updated the `Interface` version for **TBC Classic** to `20503`. (#18)
 
 ## [9.1.5][Top]
 
 - Switched to a unified package.
-- Updated the `Interface` version for _Classic_ to `11401`.
-- Updated the `Interface` version for _Retail_ to `90105`.
+- Updated the `Interface` version for **Classic Era** to `11401`. (#15)
+- Updated the `Interface` version for **Retail** to `90105`. (#16)
 
 ## [9.1.1][Top]
 
-- Updated the `Interface` version for _Classic_ to `11400`.
-- Updated the `Interface` version for _TBC Classic_ to `20502`.
+- Updated the `Interface` version for **Classic Era** to `11400`. (#13)
+- Updated the `Interface` version for **TBC Classic** to `20502`. (#14)
 
 ## [9.1.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90100`.
+- Updated the `Interface` version for **Retail** to `90100`. (#12)
 
 ## [9.0.7][Top]
 
-- Added _Burning Crusade Classic_ support.
-- Added Wago.io support.
-- Updated the `Interface` version for _Classic_ to `11307`.
+- Added **TBC Classic** support. (#10)
+- Added Wago.io support. (#9)
+- Updated the `Interface` version for **Classic Era** to `11307`. (#11)
 
 ## [9.0.5][Top]
 
-- Updated the `Interface` version for _Classic_ to `11306`.
-- Updated the `Interface` version for _Retail_ to `90005`.
+- Updated the `Interface` version for **Classic Era** to `11306`.
+- Updated the `Interface` version for **Retail** to `90005`.
 
 ## [9.0.1][Top]
 
 - Changed `Masque_Version` to `API_VERSION`.
 - Updated the `API_VERSION` to `90002`.
-- Updated the `Interface` version for _Retail_ to `90002`.
+- Updated the `Interface` version for **Retail** to `90002`.
 
 ## [9.0.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90001`.
+- Updated the `Interface` version for **Retail** to `90001`. (#8)
 
 ## [8.3.2][Top]
 
@@ -159,13 +180,13 @@
   - `JunkIcon`
   - `QuestBorder`
   - `UpgradeIcon`
-- Updated the `Border` texture for _Serenity_.
+- Updated the `Border` texture for **Serenity**.
 
 ## [8.3.1][Top]
 
 - Added a mask to some regions.
-- Added _Classic_ support.
-- Added Enchant `Border` support.
+- Added **Classic Era** support.
+- Added enchant `Border` support.
 - Added separate `Backdrop` textures for `Action`, `Item` and `Pet` buttons.
 - Added support for the following regions:
   - `ContextOverlay`
@@ -196,7 +217,7 @@
   - `Icon`
   - `Pushed`
 - Updated the `Border` and `Gloss` textures.
-- Updated the `Interface` version for _Retail_ to `80300`.
+- Updated the `Interface` version for **Retail** to `80300`. (#4)
 - Updated the `Masque_Version` to `90000`.
 - Updated the size and/or position of the following regions:
   - `AutoCastable`
@@ -304,7 +325,7 @@
 - Added `Author`, `Shape` and `Version` fields to the skin info.
 - Removed the `Notes-` ToC entries for most locales.
 - Removed the `X-eMail` ToC entry.
-- Renamed to _Masque: Serenity_.
+- Renamed to **Masque: Serenity**.
 - Updated the following ToC entries:
   - `Dependencies`
   - `Notes`
@@ -312,17 +333,17 @@
   - `X-Website`
 - Updated the `Interface` version to `40200`.
 - Updated the `Masque_Version` to `40200`.
-- Updated to Masque's API.
+- Updated to **Masque**'s API.
 
 ## [4.0.65][Top]
 
 - Added the `LBF_Version`.
-- Adjusted the `Count`, `HotKey` and `Name` positions for _Serenity_.
-- Adjusted the `Count`, `HotKey` and `Name` positions for _Serenity: Square_.
+- Adjusted the `Count`, `HotKey` and `Name` positions for **Serenity**.
+- Adjusted the `Count`, `HotKey` and `Name` positions for **Serenity: Square**.
 
 ## [4.0.63][Top]
 
-- Adjusted the `HotKey` position for _Serenity_.
+- Adjusted the `HotKey` position for **Serenity**.
 - Updated the `Interface` version to `40000`.
 
 ## [3.3.62][Top]
@@ -353,18 +374,18 @@
 
 ## [3.0.36][Top]
 
-- Changed the `BlendMode` for the `Border` regions to `"ADD"` in the _Redux_ skins.
+- Changed the `BlendMode` for the `Border` regions to `"ADD"` in the **Redux** skins.
 
 ## [3.0.34][Top]
 
-- Added two _Redux_ skins with alternate border textures.
+- Added two **Redux** skins with alternate border textures.
 - Removed the `X-RelSite-WoWI` ToC entry.
-- Updated the `Highlight` texture for _Serenity: Square_.
+- Updated the `Highlight` texture for **Serenity: Square**.
 
 ## [3.0.22][Top]
 
-- Updated the `Autocast` position for _Serenity_.
-- Updated the `Autocast` size and position for _Serenity: Square_.
+- Updated the `Autocast` position for **Serenity**.
+- Updated the `Autocast` size and position for **Serenity: Square**.
 
 ## [3.0.2][Top]
 
