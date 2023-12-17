@@ -59,7 +59,7 @@
 
 </p></details>
 
-## [10.2.0][Top
+## [10.2.0][Top]
 
 - Updated the `Interface` version for **Retail** to `100200`. (#43)
 - Updated the `Interface` version for **Wrath Classic** to `30403`. (#42)
